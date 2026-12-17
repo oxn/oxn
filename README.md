@@ -76,11 +76,11 @@
 <img align="right" width="88" style="margin-left:14px;" alt="xxx" src="https://cdn.jsdelivr.net/gh/oxn/oxn/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Dec 17 - [【记录】Wing 主题 functions.php 修改记录](https://cycy.fun/2026/12/wing-functions-php/)
+- Dec 17 - [【分享】从外部依赖到自主聚合：FindblogRss 博友圈插件改造记](https://cycy.fun/2026/12/findblogrss/)
 - Dec 06 - [别让你的cloudflare资源浪费赶紧给他部署个图床项目CloudFlare-ImgBed图床程序](https://cycy.fun/2026/12/cloudflare-imgbed/)
 - Dec 06 - [typecho-workers博客系统 oxn魔改版 新增主题与插件说明](https://cycy.fun/2026/12/typecho-workers-oxn/)
 - Dec 06 - [几分钟在CloudFlare上部署typecho-workers博客系统](https://cycy.fun/2026/12/typecho-workers/)
-- Jun 15 - [【分享】后知后觉最便宜的顶级域名XYZ，50多元就用10年，搭配Cloudflare有N王炸玩法](https://cycy.fun/2026/06/xyz50yuan/)
-- May 24 - [【分享】鸿蒙next、安卓、iOS、windows文件互传](https://cycy.fun/2026/05/hongmenkuapingtaifenxiang/)
 <!-- feed end -->
 
 </td></tr>
